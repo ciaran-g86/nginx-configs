@@ -1,0 +1,8 @@
+# ciaran-g86/nginx-configs
+.vscode/
+.env.*.local
+.pytest_cache/
+.idea/
+.env.local
+*.log
+.DS_Store
